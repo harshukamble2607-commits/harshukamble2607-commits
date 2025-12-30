@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am curently pursuing by b tech in cse at nk orchid collage of engginerring and technology solapur <br><br>currently i focuses on web devlopment <br><br>i know all basic things in html css and now rearning react.js <br><br>make a full stack website with no code method with real database <br>knows the basics of c and c++ 
+i am curently pursuing by b tech in cse at nk orchid collage of engginerring and technology solapur <br><br>currently i focuses on web devlopment <br><br>i know all basic things in html css and now learning react.js <br><br>make a full stack website with no code method with real database <br>knows the basics of c and c++ 
 
 
 ## 🌐 Socials:
