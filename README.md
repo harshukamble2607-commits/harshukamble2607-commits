@@ -1,5 +1,5 @@
 # 💫 About Me:
-"As a 2nd-year Computer Science student, I combine a data-driven engineering mindset with a passion for Brand Management and Strategic Consulting. I am eager to apply my skills in Design Research and Digital Marketing to help solve complex business challenges within the Tata Group. I focus on bridging the gap between technical logic and creative customer experiences."
+Ambitious Computer Science and Engineering student at N.K. Orchid College of Engineering and Technology, Solapur. Currently specializing in Front-End Development with a solid foundation in HTML5, CSS3, and JavaScript. Actively expanding my expertise by learning React.js to build dynamic, user-centric web applications. Passionate about writing clean code and solving complex problems through modern web technologies.
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshukamble2607@gmail.com) 
 
