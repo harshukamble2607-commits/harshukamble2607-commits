@@ -1,7 +1,5 @@
 # 💫 About Me:
-i am curently pursuing by b tech in cse at nk orchid collage of engginerring and technology solapur <br><br>currently i focuses on web devlopment <br><br>i know all basic things in html css and now learning react.js <br><br>make a full stack website with no code method with real database <br>knows the basics of c and c++ 
-
-
+"As a 2nd-year Computer Science student, I combine a data-driven engineering mindset with a passion for Brand Management and Strategic Consulting. I am eager to apply my skills in Design Research and Digital Marketing to help solve complex business challenges within the Tata Group. I focus on bridging the gap between technical logic and creative customer experiences."
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshukamble2607@gmail.com) 
 
