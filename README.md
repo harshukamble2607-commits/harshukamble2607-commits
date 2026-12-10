@@ -1,21 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Harshvardhan%20Kamble&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Engineering%20Student%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=18" />
-
-# Hi 👋, I'm Harshvardhan
-
-### 🚀 Building • Learning • Improving
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Aspiring+Full-Stack+Developer;Building+Real-World+Projects;Exploring+AI+and+Healthcare+Tech;Always+Learning+Something+New" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,0,0,0&height=180&section=header&text=Harshvardhan%20Kamble&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=16" />
 
 <br/>
 
 <a href="https://www.linkedin.com/in/harshvardhan-kamble-36820132a">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="https://github.com/harshukamble2607-commits">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:harshukamble2607@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -24,157 +20,99 @@
 
 ## 👨‍💻 About Me
 
-🎓 Third-Year **Computer Science Engineering** student at **N.K. Orchid College of Engineering & Technology, Solapur**
+🎓 **Third-Year Computer Science Engineering** student at **N.K. Orchid College of Engineering & Technology, Solapur**
 
-💻 Interested in building practical, user-focused web applications and full-stack systems.
+💻 Building practical, user-focused full-stack applications with modern tech stacks
 
-🧠 Currently exploring **React, FastAPI, backend development, AI integration, and Java DSA**.
+🧠 Currently mastering **React, FastAPI, PostgreSQL, Docker, and Java DSA**
 
-🚀 Working on projects that combine **technology, real-world problems, and AI-assisted workflows**.
+🚀 Focused on **AI-integrated healthcare solutions** and real-world problem solving
 
-🎯 **Goal:** Secure a software development internship and grow into a strong Full-Stack Developer.
-
-<br/>
-
-## ⚡ What I'm Currently Working On
-
-```text
-🔭 Building     → Full-Stack & AI-powered applications
-🌱 Learning     → React.js, FastAPI & Backend Development
-🧠 Practicing   → Java & Data Structures and Algorithms
-🚀 Exploring    → AI APIs and Healthcare Technology
-🎯 Goal         → Internship + Strong Software Engineering Career
-```
+🎯 **Target:** Software Development Internship → Full-Stack Engineer
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" />
-</p>
-
-### 🎨 Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
-</p>
-
-### ⚙️ Backend & Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb" />
-</p>
-
-### 🧰 Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
-</p>
+| Category | Technologies |
+|----------|--------------|
+| **Languages** | `C` `C++` `Java` `JavaScript` `Python` |
+| **Frontend** | `React` `Vite` `Tailwind CSS` `HTML5` `CSS3` |
+| **Backend** | `FastAPI` `Node.js` `PostgreSQL` `MongoDB` |
+| **Tools & DevOps** | `Git` `GitHub` `Docker` `Postman` `VS Code` |
+| **AI/ML** | `Google Gemini API` `Speech-to-Text` `Prompt Engineering` |
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-<div align="center">
+### 🩺 [Clinix](https://github.com/harshukamble2607-commits/clinix) — *AI-Assisted Digital Consultation Platform*
+> **Tech:** `Python` `FastAPI` `PostgreSQL` `React` `Vite` `Docker` `Google Gemini API`
 
-## 🩺 Clinix
-
-### AI-Assisted Digital Consultation Platform
-
-</div>
-
-Clinix helps doctors streamline patient consultations through **speech-to-text and AI-assisted structured case documentation**.
-
-✨ **Key Features**
-
-* 🎙️ Real-time patient conversation transcription
-* 📝 AI-generated structured case history
-* 👨‍⚕️ Doctor review, edit & approval workflow
-* 🔒 Doctor remains in control of diagnosis and treatment
-* 💊 Medicine suggestions unlocked only after case approval
-* 📊 Audio signal detection & upload diagnostics
-* 🧪 24 passing tests
-
-**Tech Stack**
-
-`Python` • `FastAPI` • `PostgreSQL` • `React` • `Vite` • `Docker` • `Google Gemini API`
-
-> 🤖 **AI assists the doctor. The doctor makes the decisions.**
+- Real-time **speech-to-text** transcription of doctor-patient conversations
+- **AI-generated structured case history** with doctor review/approval workflow
+- Doctor retains full control over diagnosis & treatment decisions
+- Medicine suggestions unlocked only after case approval
+- 24 passing tests · Containerized with Docker
 
 ---
 
-<div align="center">
+### 🌾 [FarmSwift](https://harshukamble2607-commits.github.io/farmswift/) — *Farm-to-Consumer Marketplace*
+> **Tech:** `HTML` `CSS` `JavaScript` `Google Apps Script` `Google Sheets`
 
-## 🌾 FarmSwift
-
-### Farm-to-Consumer Marketplace
-
-</div>
-
-A lightweight platform connecting **farmers, customers, delivery partners, storage partners, and administrators**.
-
-**Tech Stack**
-
-`HTML` • `CSS` • `JavaScript` • `Google Apps Script` • `Google Sheets`
-
-🔗 **Live Demo:**
-https://harshukamble2607-commits.github.io/farmswift/
+- Connects **farmers, customers, delivery & storage partners, admins**
+- Lightweight, serverless architecture using Google Sheets as backend
+- Live demo deployed on GitHub Pages
 
 ---
 
-<div align="center">
+### 🎬 [Netflix Clone](https://harshukamble2607-commits.github.io/netflix-clone/) — *Responsive Landing Page*
+> **Tech:** `HTML5` `CSS3`
 
-## 🎬 Netflix Clone
-
-### Responsive Landing Page
-
-</div>
-
-A responsive Netflix-inspired landing page built to improve frontend design and layout skills.
-
-**Tech Stack**
-
-`HTML5` • `CSS3`
-
-🔗 **Live Demo:**
-https://harshukamble2607-commits.github.io/netflix-clone/
+- Pixel-perfect responsive clone focusing on layout & design fundamentals
+- Mobile-first approach with modern CSS techniques
 
 ---
 
-# 📊 GitHub Analytics
+### 🤖 [AI Interview Simulator](https://github.com/harshukamble2607-commits/AI-Interview-simulator) — *Mock Interview Practice Platform*
+> **Tech:** `React` `Node.js` `FastAPI` `Google Gemini API`
+
+- AI-powered mock interviews with real-time feedback
+- Role-specific questions & performance analytics
+- Full-stack with separate client/server architecture
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=harshukamble2607-commits&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshukamble2607-commits&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshukamble2607-commits&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshukamble2607-commits&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=harshukamble2607-commits&theme=tokyonight&hide_border=true&border_radius=12" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=harshukamble2607-commits&theme=tokyonight&hide_border=true&border_radius=12&background=0d1117" />
 
 </div>
 
 ---
 
-# 🐍 Contribution Graph
+## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harshukamble2607-commits/harshukamble2607-commits/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://raw.githubusercontent.com/harshukamble2607-commits/harshukamble2607-commits/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
 ---
 
-# 🏆 GitHub Trophies
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=harshukamble2607-commits&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+<img src="https://github-profile-trophy.vercel.app/?username=harshukamble2607-commits&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
 
 </div>
 
@@ -182,27 +120,25 @@ https://harshukamble2607-commits.github.io/netflix-clone/
 
 ## 📈 Developer Journey
 
-```text
-2025  ████░░░░░░  Started exploring Web Development
-2026  ███████░░░  Building Full-Stack & AI-powered Projects
+```
+2025  ████░░░░░░  Started Web Development Journey
+2026  ███████░░░  Building Full-Stack & AI-Powered Projects
 2027  █████████░  Internship • Open Source • Advanced Development
 2028  ██████████  Software Engineering Career 🚀
 ```
 
 ---
 
-# 🤝 Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="mailto:harshukamble2607@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-harshukamble2607%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/harshvardhan-kamble-36820132a">
   <img src="https://img.shields.io/badge/LinkedIn-Harshvardhan%20Kamble-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="https://github.com/harshukamble2607-commits">
   <img src="https://img.shields.io/badge/GitHub-harshukamble2607--commits-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -223,6 +159,6 @@ https://harshukamble2607-commits.github.io/netflix-clone/
 
 ⭐ **Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,0,0,0&height=100&section=footer" />
 
 </div>
